@@ -26,7 +26,7 @@ public class Aplicacion {
                     System.out.println("¡Hasta luego!");
                     break;
                 default:
-                    System.out.println("Opción no válida. Intente de nuevo.");
+                    System.out.println("Opcion no valida. Intente de nuevo.");
             }
             System.out.println(); // Línea en blanco para separar iteraciones
         }
@@ -34,10 +34,10 @@ public class Aplicacion {
     }
 
     private static void mostrarMenu() {
-        System.out.println("---- MENÚ ----");
-        System.out.println("1. Generar y analizar números");
+        System.out.println("---- MENU ----");
+        System.out.println("1. Generar y analizar numeros");
         System.out.println("2. Salir");
-        System.out.print("Seleccione una opción: ");
+        System.out.print("Seleccione una opcion: ");
     }
 
     private static void ejecutarAnalisis() {
@@ -51,16 +51,16 @@ public class Aplicacion {
         List<Integer> listaNumeros = generador.generar(CANTIDAD_NUMEROS, VALOR_MINIMO, VALOR_MAXIMO);
 
         // 3. Mostrar la lista generada.
-        System.out.println("\nLista de números generados: " + listaNumeros);
+        System.out.println("\nLista de numeros generados: " + listaNumeros);
         System.out.println("-------------------------------------");
 
         // 4. Analizar la lista y mostrar los resultados.
         AnalizadorNumeros analizador = new AnalizadorNumeros(listaNumeros);
 
         System.out.printf("Promedio: %.2f%n", analizador.getPromedio());
-        System.out.println("Cantidad de números pares: " + analizador.getCantidadPares());
-        System.out.println("Cantidad de números primos: " + analizador.getCantidadPrimos());
-        System.out.println("Número mayor: " + analizador.getNumeroMayor());
-        System.out.println("Número menor: " + analizador.getNumeroMenor());
+        System.out.println("Cantidad de numeros pares: " + analizador.getCantidadPares());
+        System.out.println("Cantidad de numeros primos: " + analizador.getCantidadPrimos());
+        System.out.println("Numero mayor: " + analizador.getNumeroMayor());
+        System.out.println("Numero menor: " + analizador.getNumeroMenor());
     }
 }
